@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="SA PLAY — Watch, create and earn with original videos.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.svg">
+  <link rel="stylesheet" href="styles.css">
+  <title>SA PLAY</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span>SA</span> PLAY</a>
+    <button id="installBtn" class="install hidden">Install app</button>
+    <button id="profileBtn" class="avatar" aria-label="Profile">S</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">YOUR VIDEOS. YOUR WORLD.</p>
+        <h1>Create. Share.<br><span>Get discovered.</span></h1>
+        <p class="muted">A home for original creators and fresh ideas.</p>
+        <button class="primary" id="uploadHero">＋ Upload a video</button>
+      </div>
+      <div class="hero-mark"><div class="play">▶</div><small>SA PLAY</small></div>
+    </section>
+
+    <nav class="tabs" aria-label="Video categories">
+      <button class="tab active" data-filter="all">For you</button>
+      <button class="tab" data-filter="shorts">Shorts</button>
+      <button class="tab" data-filter="long">Videos</button>
+    </nav>
+
+    <section id="videoGrid" class="video-grid">
+      <article class="video-card" data-kind="shorts">
+        <div class="thumb t1"><span>▶</span><small>0:28</small></div>
+        <div class="video-info"><div class="channel-dot">A</div><div><b>Make something amazing</b><p>SA PLAY Studio · Demo video</p></div></div>
+      </article>
+      <article class="video-card" data-kind="long">
+        <div class="thumb t2"><span>▶</span><small>8:42</small></div>
+        <div class="video-info"><div class="channel-dot cyan">C</div><div><b>Creator ideas for everyone</b><p>Creative Corner · Demo video</p></div></div>
+      </article>
+      <article class="video-card" data-kind="shorts">
+        <div class="thumb t3"><span>▶</span><small>0:41</small></div>
+        <div class="video-info"><div class="channel-dot purple">M</div><div><b>Small moments, big stories</b><p>Motion Lab · Demo video</p></div></div>
+      </article>
+    </section>
+
+    <section class="creator-panel">
+      <div><p class="eyebrow">CREATOR PROGRAM</p><h2>Your channel can grow here.</h2>
+      <p class="muted">SA PLAY's proposed eligibility target: 10,000 genuine followers and 1,000,000 valid views. Applications are reviewed for original content and policy compliance.</p></div>
+      <div class="metrics"><div><strong>10K</strong><span>Followers</span></div><div><strong>1M</strong><span>Valid views</span></div></div>
+    </section>
+
+    <section class="rules">
+      <h2>Original content matters</h2>
+      <p>Upload videos you created or have permission to use. Content that violates copyright or community rules may be removed. Confirmed violations can receive a strike; repeated or serious violations may lead to account restrictions. Creators should have a way to appeal moderation decisions.</p>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <a class="selected" href="#">⌂<small>Home</small></a>
+    <a href="#videoGrid">▣<small>Explore</small></a>
+    <button id="uploadNav">＋<small>Upload</small></button>
+    <a href="#creator">◉<small>Creator</small></a>
+  </nav>
+
+  <input id="videoInput" type="file" accept="video/*" hidden>
+  <div id="toast" role="status" class="toast" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
